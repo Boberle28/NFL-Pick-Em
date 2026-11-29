@@ -1412,8 +1412,8 @@
         "away": "Baltimore Ravens",
         "homeMoneyline": -320,
         "awayMoneyline": 260,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 26,
+        "awayScore": 23
       },
       "Game 12": {
         "home": "Los Angeles Chargers",
@@ -2256,7 +2256,7 @@
     },
     "Indianapolis Colts": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "Miami Dolphins": {
@@ -2300,7 +2300,7 @@
       "ties": 1
     },
     "New York Giants": {
-      "wins": 6,
+      "wins": 7,
       "losses": 3,
       "ties": 1
     },
