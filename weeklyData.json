@@ -1388,8 +1388,8 @@
         "away": "New York Jets",
         "homeMoneyline": 172,
         "awayMoneyline": -205,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 12,
+        "awayScore": 23
       },
       "Game 9": {
         "home": "Minnesota Vikings",
