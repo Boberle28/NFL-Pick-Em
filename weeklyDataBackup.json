@@ -1396,8 +1396,8 @@
         "away": "Atlanta Falcons",
         "homeMoneyline": -300,
         "awayMoneyline": 245,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 28,
+        "awayScore": 14
       },
       "Game 10": {
         "home": "Jacksonville Jaguars",
@@ -2236,7 +2236,7 @@
     },
     "Atlanta Falcons": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
@@ -2370,7 +2370,7 @@
       "ties": 0
     },
     "Minnesota Vikings": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0
     }

@@ -1372,8 +1372,8 @@
         "away": "New Orleans Saints",
         "homeMoneyline": -590,
         "awayMoneyline": 430,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 19,
+        "awayScore": 9
       },
       "Game 7": {
         "home": "Indianapolis Colts",
@@ -2250,7 +2250,7 @@
       "ties": 0
     },
     "Cincinnati Bengals": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0
     },
@@ -2276,7 +2276,7 @@
     },
     "New Orleans Saints": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Arizona Cardinals": {
