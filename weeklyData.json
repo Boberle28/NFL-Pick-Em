@@ -1380,8 +1380,8 @@
         "away": "New York Giants",
         "homeMoneyline": 270,
         "awayMoneyline": -335,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 30,
+        "awayScore": 34
       },
       "Game 8": {
         "home": "Miami Dolphins",
@@ -1404,8 +1404,8 @@
         "away": "Tennessee Titans",
         "homeMoneyline": -1200,
         "awayMoneyline": 750,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 37,
+        "awayScore": 20
       },
       "Game 11": {
         "home": "Houston Texans",
@@ -2305,7 +2305,7 @@
       "ties": 1
     },
     "Jacksonville Jaguars": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0
     },
@@ -2321,7 +2321,7 @@
     },
     "Tennessee Titans": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "Seattle Seahawks": {
