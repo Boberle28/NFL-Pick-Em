@@ -1420,8 +1420,8 @@
         "away": "New England Patriots",
         "homeMoneyline": -112,
         "awayMoneyline": -104,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 35
       },
       "Game 13": {
         "home": "Arizona Cardinals",
@@ -2226,7 +2226,7 @@
     },
     "Los Angeles Chargers": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "Kansas City Chiefs": {
@@ -2261,11 +2261,11 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "New England Patriots": {
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0
     },
@@ -2285,7 +2285,7 @@
       "ties": 0
     },
     "New York Jets": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -2350,7 +2350,7 @@
       "ties": 0
     },
     "Houston Texans": {
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
       "ties": 0
     },
@@ -2361,7 +2361,7 @@
     },
     "Baltimore Ravens": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Chicago Bears": {
