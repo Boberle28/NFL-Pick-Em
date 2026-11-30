@@ -1428,8 +1428,8 @@
         "away": "Washington Commanders",
         "homeMoneyline": 275,
         "awayMoneyline": -340,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 17,
+        "awayScore": 27
       },
       "Game 14": {
         "home": "San Francisco 49ers",
@@ -2281,7 +2281,7 @@
     },
     "Arizona Cardinals": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "New York Jets": {
@@ -2295,7 +2295,7 @@
       "ties": 0
     },
     "Washington Commanders": {
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "ties": 1
     },
