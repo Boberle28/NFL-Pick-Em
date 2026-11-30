@@ -1444,8 +1444,8 @@
         "away": "Las Vegas Raiders",
         "homeMoneyline": -225,
         "awayMoneyline": 190,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 13,
+        "awayScore": 16
       },
       "Game 16": {
         "home": "Tampa Bay Buccaneers",
