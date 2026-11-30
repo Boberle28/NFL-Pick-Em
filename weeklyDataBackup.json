@@ -1436,16 +1436,16 @@
         "away": "Seattle Seahawks",
         "homeMoneyline": -172,
         "awayMoneyline": 144,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 17
       },
       "Game 15": {
         "home": "Cleveland Browns",
         "away": "Las Vegas Raiders",
         "homeMoneyline": -225,
         "awayMoneyline": 190,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 13,
+        "awayScore": 16
       },
       "Game 16": {
         "home": "Tampa Bay Buccaneers",
@@ -2326,11 +2326,11 @@
     },
     "Seattle Seahawks": {
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "San Francisco 49ers": {
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
       "ties": 0
     },
