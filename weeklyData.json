@@ -1462,8 +1462,8 @@
         "away": "Kansas City Chiefs",
         "homeMoneyline": 110,
         "awayMoneyline": -130,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 17
       },
       "Game 2": {
         "home": "Atlanta Falcons",
