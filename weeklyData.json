@@ -1510,8 +1510,8 @@
         "away": "San Francisco 49ers",
         "homeMoneyline": 220,
         "awayMoneyline": -270,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 23,
+        "awayScore": 33
       },
       "Game 8": {
         "home": "Tampa Bay Buccaneers",
