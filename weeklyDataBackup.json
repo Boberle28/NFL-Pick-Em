@@ -1462,8 +1462,8 @@
         "away": "Kansas City Chiefs",
         "homeMoneyline": 110,
         "awayMoneyline": -130,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 17
       },
       "Game 2": {
         "home": "Atlanta Falcons",
@@ -2241,7 +2241,7 @@
     },
     "Tampa Bay Buccaneers": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Cleveland Browns": {
@@ -2310,7 +2310,7 @@
       "ties": 0
     },
     "Carolina Panthers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0
     },

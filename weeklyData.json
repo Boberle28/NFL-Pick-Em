@@ -1494,8 +1494,8 @@
         "away": "Washington Commanders",
         "homeMoneyline": 235,
         "awayMoneyline": -290,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 27,
+        "awayScore": 20
       },
       "Game 6": {
         "home": "New Orleans Saints",
@@ -1518,8 +1518,8 @@
         "away": "Los Angeles Chargers",
         "homeMoneyline": -370,
         "awayMoneyline": 295,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 12
       },
       "Game 9": {
         "home": "Denver Broncos",
@@ -2226,11 +2226,11 @@
     },
     "Los Angeles Chargers": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Kansas City Chiefs": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -2240,7 +2240,7 @@
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -2296,7 +2296,7 @@
     },
     "Washington Commanders": {
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     "New York Giants": {
@@ -2320,7 +2320,7 @@
       "ties": 0
     },
     "Tennessee Titans": {
-      "wins": 1,
+      "wins": 2,
       "losses": 10,
       "ties": 0
     },
@@ -2346,7 +2346,7 @@
     },
     "Los Angeles Rams": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "Houston Texans": {
