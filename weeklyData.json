@@ -1526,8 +1526,8 @@
         "away": "Miami Dolphins",
         "homeMoneyline": -1600,
         "awayMoneyline": 900,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 41,
+        "awayScore": 10
       },
       "Game 10": {
         "home": "Arizona Cardinals",
@@ -2261,7 +2261,7 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "New England Patriots": {
@@ -2315,7 +2315,7 @@
       "ties": 0
     },
     "Denver Broncos": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
