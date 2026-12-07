@@ -1534,8 +1534,8 @@
         "away": "Philadelphia Eagles",
         "homeMoneyline": 180,
         "awayMoneyline": -215,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 39,
+        "awayScore": 38
       },
       "Game 11": {
         "home": "Minnesota Vikings",
@@ -2216,7 +2216,7 @@
   "teams": {
     "Philadelphia Eagles": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Dallas Cowboys": {
@@ -2280,7 +2280,7 @@
       "ties": 0
     },
     "Arizona Cardinals": {
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0
     },

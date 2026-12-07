@@ -1542,16 +1542,16 @@
         "away": "Carolina Panthers",
         "homeMoneyline": -290,
         "awayMoneyline": 235,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 30,
+        "awayScore": 17
       },
       "Game 12": {
         "home": "New England Patriots",
         "away": "Buffalo Bills",
         "homeMoneyline": 430,
         "awayMoneyline": -590,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 26,
+        "awayScore": 24
       },
       "Game 13": {
         "home": "Pittsburgh Steelers",
@@ -2265,7 +2265,7 @@
       "ties": 0
     },
     "New England Patriots": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -2311,7 +2311,7 @@
     },
     "Carolina Panthers": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "Denver Broncos": {
@@ -2356,7 +2356,7 @@
     },
     "Buffalo Bills": {
       "wins": 10,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "Baltimore Ravens": {
@@ -2370,7 +2370,7 @@
       "ties": 0
     },
     "Minnesota Vikings": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     }
