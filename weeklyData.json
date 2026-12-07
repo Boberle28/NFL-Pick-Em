@@ -1558,8 +1558,8 @@
         "away": "Houston Texans",
         "homeMoneyline": 128,
         "awayMoneyline": -152,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 13
       },
       "Game 14": {
         "home": "Seattle Seahawks",
