@@ -1574,120 +1574,120 @@
       "Game 1": {
         "home": "New England Patriots",
         "away": "Minnesota Vikings",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 200,
+        "awayMoneyline": -245,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 2": {
         "home": "Cleveland Browns",
         "away": "Atlanta Falcons",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -196,
+        "awayMoneyline": 164,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 3": {
         "home": "Detroit Lions",
         "away": "Tennessee Titans",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -700,
+        "awayMoneyline": 500,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 4": {
         "home": "Miami Dolphins",
         "away": "Chicago Bears",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 870,
+        "awayMoneyline": -1500,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 5": {
         "home": "New York Jets",
         "away": "Denver Broncos",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 150,
+        "awayMoneyline": -178,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 6": {
         "home": "Philadelphia Eagles",
         "away": "Indianapolis Colts",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -210,
+        "awayMoneyline": 176,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 7": {
         "home": "Washington Commanders",
         "away": "Houston Texans",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 142,
+        "awayMoneyline": -168,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 8": {
         "home": "Carolina Panthers",
         "away": "New Orleans Saints",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -300,
+        "awayMoneyline": 245,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 9": {
         "home": "Baltimore Ravens",
         "away": "Tampa Bay Buccaneers",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -132,
+        "awayMoneyline": 112,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 10": {
         "home": "Las Vegas Raiders",
         "away": "Los Angeles Chargers",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -190,
+        "awayMoneyline": 160,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 11": {
         "home": "Cincinnati Bengals",
         "away": "Kansas City Chiefs",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 102,
+        "awayMoneyline": -120,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 12": {
         "home": "San Francisco 49ers",
         "away": "Los Angeles Rams",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -225,
+        "awayMoneyline": 188,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 13": {
         "home": "Seattle Seahawks",
         "away": "New York Giants",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -350,
+        "awayMoneyline": 280,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 14": {
         "home": "Green Bay Packers",
         "away": "Buffalo Bills",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 116,
+        "awayMoneyline": -136,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 15": {
         "home": "Jacksonville Jaguars",
         "away": "Pittsburgh Steelers",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -320,
+        "awayMoneyline": 260,
         "homeScore": -1,
         "awayScore": -1
       }
