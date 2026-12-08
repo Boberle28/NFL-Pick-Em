@@ -1566,128 +1566,128 @@
         "away": "Dallas Cowboys",
         "homeMoneyline": -330,
         "awayMoneyline": 265,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 36,
+        "awayScore": 10
       }
     },
     "week14": {
       "Game 1": {
         "home": "New England Patriots",
         "away": "Minnesota Vikings",
-        "homeMoneyline": 200,
-        "awayMoneyline": -245,
+        "homeMoneyline": 190,
+        "awayMoneyline": -230,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 2": {
         "home": "Cleveland Browns",
         "away": "Atlanta Falcons",
-        "homeMoneyline": -196,
-        "awayMoneyline": 164,
+        "homeMoneyline": -225,
+        "awayMoneyline": 188,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 3": {
         "home": "Detroit Lions",
         "away": "Tennessee Titans",
-        "homeMoneyline": -700,
-        "awayMoneyline": 500,
+        "homeMoneyline": -500,
+        "awayMoneyline": 385,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 4": {
         "home": "Miami Dolphins",
         "away": "Chicago Bears",
-        "homeMoneyline": 870,
-        "awayMoneyline": -1500,
+        "homeMoneyline": 1200,
+        "awayMoneyline": -2500,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 5": {
         "home": "New York Jets",
         "away": "Denver Broncos",
-        "homeMoneyline": 150,
-        "awayMoneyline": -178,
+        "homeMoneyline": 138,
+        "awayMoneyline": -164,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 6": {
         "home": "Philadelphia Eagles",
         "away": "Indianapolis Colts",
-        "homeMoneyline": -210,
-        "awayMoneyline": 176,
+        "homeMoneyline": -174,
+        "awayMoneyline": 146,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 7": {
         "home": "Washington Commanders",
         "away": "Houston Texans",
-        "homeMoneyline": 142,
-        "awayMoneyline": -168,
+        "homeMoneyline": 132,
+        "awayMoneyline": -156,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 8": {
         "home": "Carolina Panthers",
         "away": "New Orleans Saints",
-        "homeMoneyline": -300,
-        "awayMoneyline": 245,
+        "homeMoneyline": -250,
+        "awayMoneyline": 205,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 9": {
         "home": "Baltimore Ravens",
         "away": "Tampa Bay Buccaneers",
-        "homeMoneyline": -132,
-        "awayMoneyline": 112,
+        "homeMoneyline": -130,
+        "awayMoneyline": 110,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 10": {
         "home": "Las Vegas Raiders",
         "away": "Los Angeles Chargers",
-        "homeMoneyline": -190,
-        "awayMoneyline": 160,
+        "homeMoneyline": -176,
+        "awayMoneyline": 148,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 11": {
         "home": "Cincinnati Bengals",
         "away": "Kansas City Chiefs",
-        "homeMoneyline": 102,
-        "awayMoneyline": -120,
+        "homeMoneyline": 122,
+        "awayMoneyline": -144,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 12": {
         "home": "San Francisco 49ers",
         "away": "Los Angeles Rams",
-        "homeMoneyline": -225,
-        "awayMoneyline": 188,
+        "homeMoneyline": -295,
+        "awayMoneyline": 240,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 13": {
         "home": "Seattle Seahawks",
         "away": "New York Giants",
-        "homeMoneyline": -350,
-        "awayMoneyline": 280,
+        "homeMoneyline": -320,
+        "awayMoneyline": 260,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 14": {
         "home": "Green Bay Packers",
         "away": "Buffalo Bills",
-        "homeMoneyline": 116,
-        "awayMoneyline": -136,
+        "homeMoneyline": 112,
+        "awayMoneyline": -132,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 15": {
         "home": "Jacksonville Jaguars",
         "away": "Pittsburgh Steelers",
-        "homeMoneyline": -320,
-        "awayMoneyline": 260,
+        "homeMoneyline": -270,
+        "awayMoneyline": 220,
         "homeScore": -1,
         "awayScore": -1
       }
@@ -2290,7 +2290,7 @@
       "ties": 0
     },
     "Pittsburgh Steelers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -2351,7 +2351,7 @@
     },
     "Houston Texans": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "Buffalo Bills": {
