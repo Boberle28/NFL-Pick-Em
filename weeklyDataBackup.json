@@ -1576,8 +1576,8 @@
         "away": "Minnesota Vikings",
         "homeMoneyline": 190,
         "awayMoneyline": -230,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 9,
+        "awayScore": 10
       },
       "Game 2": {
         "home": "Cleveland Browns",
@@ -2221,7 +2221,7 @@
     },
     "Dallas Cowboys": {
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Los Angeles Chargers": {
@@ -2325,7 +2325,7 @@
       "ties": 0
     },
     "Seattle Seahawks": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
