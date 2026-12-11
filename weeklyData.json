@@ -1576,8 +1576,8 @@
         "away": "Minnesota Vikings",
         "homeMoneyline": 190,
         "awayMoneyline": -230,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 9,
+        "awayScore": 10
       },
       "Game 2": {
         "home": "Cleveland Browns",
