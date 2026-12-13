@@ -1608,8 +1608,8 @@
         "away": "Denver Broncos",
         "homeMoneyline": 138,
         "awayMoneyline": -164,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 22,
+        "awayScore": 24
       },
       "Game 6": {
         "home": "Philadelphia Eagles",
@@ -1640,8 +1640,8 @@
         "away": "Tampa Bay Buccaneers",
         "homeMoneyline": -130,
         "awayMoneyline": 110,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 32,
+        "awayScore": 33
       },
       "Game 10": {
         "home": "Las Vegas Raiders",
@@ -2261,7 +2261,7 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "New England Patriots": {
@@ -2276,7 +2276,7 @@
     },
     "New Orleans Saints": {
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "Arizona Cardinals": {
@@ -2310,7 +2310,7 @@
       "ties": 0
     },
     "Carolina Panthers": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0
     },
@@ -2365,7 +2365,7 @@
       "ties": 0
     },
     "Chicago Bears": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
