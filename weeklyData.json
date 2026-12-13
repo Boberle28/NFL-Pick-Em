@@ -1584,24 +1584,24 @@
         "away": "Atlanta Falcons",
         "homeMoneyline": -225,
         "awayMoneyline": 188,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 27,
+        "awayScore": 13
       },
       "Game 3": {
         "home": "Detroit Lions",
         "away": "Tennessee Titans",
         "homeMoneyline": -500,
         "awayMoneyline": 385,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 31,
+        "awayScore": 24
       },
       "Game 4": {
         "home": "Miami Dolphins",
         "away": "Chicago Bears",
         "homeMoneyline": 1200,
         "awayMoneyline": -2500,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 23,
+        "awayScore": 29
       },
       "Game 5": {
         "home": "New York Jets",
@@ -1616,24 +1616,24 @@
         "away": "Indianapolis Colts",
         "homeMoneyline": -174,
         "awayMoneyline": 146,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 0,
+        "awayScore": 27
       },
       "Game 7": {
         "home": "Washington Commanders",
         "away": "Houston Texans",
         "homeMoneyline": 132,
         "awayMoneyline": -156,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 22,
+        "awayScore": 19
       },
       "Game 8": {
         "home": "Carolina Panthers",
         "away": "New Orleans Saints",
         "homeMoneyline": -250,
         "awayMoneyline": 205,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 52,
+        "awayScore": 35
       },
       "Game 9": {
         "home": "Baltimore Ravens",
@@ -1656,8 +1656,8 @@
         "away": "Kansas City Chiefs",
         "homeMoneyline": 122,
         "awayMoneyline": -144,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 30,
+        "awayScore": 20
       },
       "Game 12": {
         "home": "San Francisco 49ers",
@@ -2216,7 +2216,7 @@
   "teams": {
     "Philadelphia Eagles": {
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "Dallas Cowboys": {
@@ -2231,12 +2231,12 @@
     },
     "Kansas City Chiefs": {
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "Atlanta Falcons": {
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
@@ -2245,17 +2245,17 @@
       "ties": 0
     },
     "Cleveland Browns": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
     "Cincinnati Bengals": {
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0
     },
     "Indianapolis Colts": {
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0
     },
@@ -2295,7 +2295,7 @@
       "ties": 0
     },
     "Washington Commanders": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 1
     },
@@ -2321,7 +2321,7 @@
     },
     "Tennessee Titans": {
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Seattle Seahawks": {
@@ -2340,7 +2340,7 @@
       "ties": 0
     },
     "Detroit Lions": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -2351,7 +2351,7 @@
     },
     "Houston Texans": {
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Buffalo Bills": {
