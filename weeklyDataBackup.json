@@ -1648,8 +1648,8 @@
         "away": "Los Angeles Chargers",
         "homeMoneyline": -176,
         "awayMoneyline": 148,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 18,
+        "awayScore": 41
       },
       "Game 11": {
         "home": "Cincinnati Bengals",
@@ -2225,7 +2225,7 @@
       "ties": 0
     },
     "Los Angeles Chargers": {
-      "wins": 1,
+      "wins": 2,
       "losses": 11,
       "ties": 0
     },
@@ -2271,7 +2271,7 @@
     },
     "Las Vegas Raiders": {
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "New Orleans Saints": {
