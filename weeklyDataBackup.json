@@ -1664,8 +1664,8 @@
         "away": "Los Angeles Rams",
         "homeMoneyline": -295,
         "awayMoneyline": 240,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 27,
+        "awayScore": 12
       },
       "Game 13": {
         "home": "Seattle Seahawks",
@@ -2330,7 +2330,7 @@
       "ties": 0
     },
     "San Francisco 49ers": {
-      "wins": 11,
+      "wins": 12,
       "losses": 1,
       "ties": 0
     },
@@ -2346,7 +2346,7 @@
     },
     "Los Angeles Rams": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "Houston Texans": {

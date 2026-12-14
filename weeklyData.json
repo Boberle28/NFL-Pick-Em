@@ -1672,8 +1672,8 @@
         "away": "New York Giants",
         "homeMoneyline": -320,
         "awayMoneyline": 260,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 38,
+        "awayScore": 10
       },
       "Game 14": {
         "home": "Green Bay Packers",
@@ -2301,7 +2301,7 @@
     },
     "New York Giants": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 1
     },
     "Jacksonville Jaguars": {
@@ -2325,7 +2325,7 @@
       "ties": 0
     },
     "Seattle Seahawks": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
