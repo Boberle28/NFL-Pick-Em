@@ -1698,8 +1698,8 @@
         "away": "San Francisco 49ers",
         "homeMoneyline": 640,
         "awayMoneyline": -950,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 21,
+        "awayScore": 31
       },
       "Game 2": {
         "home": "Philadelphia Eagles",
