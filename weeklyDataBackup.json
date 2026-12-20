@@ -1738,8 +1738,8 @@
         "away": "Cleveland Browns",
         "homeMoneyline": -142,
         "awayMoneyline": 120,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 21,
+        "awayScore": 13
       },
       "Game 7": {
         "home": "Pittsburgh Steelers",
@@ -2261,7 +2261,7 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 12,
+      "losses": 13,
       "ties": 0
     },
     "New England Patriots": {
@@ -2335,7 +2335,7 @@
       "ties": 0
     },
     "Green Bay Packers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
