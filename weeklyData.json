@@ -1754,8 +1754,8 @@
         "away": "New Orleans Saints",
         "homeMoneyline": -330,
         "awayMoneyline": 265,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 32
       },
       "Game 9": {
         "home": "Washington Commanders",
