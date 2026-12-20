@@ -1722,8 +1722,8 @@
         "away": "Miami Dolphins",
         "homeMoneyline": -950,
         "awayMoneyline": 640,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 28,
+        "awayScore": 7
       },
       "Game 5": {
         "home": "Tennessee Titans",
@@ -2355,7 +2355,7 @@
       "ties": 0
     },
     "Buffalo Bills": {
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0
     },
@@ -2366,7 +2366,7 @@
     },
     "Chicago Bears": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "Minnesota Vikings": {
