@@ -1706,8 +1706,8 @@
         "away": "Seattle Seahawks",
         "homeMoneyline": 520,
         "awayMoneyline": -720,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 17,
+        "awayScore": 25
       },
       "Game 3": {
         "home": "Buffalo Bills",
