@@ -1770,8 +1770,8 @@
         "away": "Cincinnati Bengals",
         "homeMoneyline": 164,
         "awayMoneyline": -196,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 45,
+        "awayScore": 20
       },
       "Game 11": {
         "home": "Houston Texans",

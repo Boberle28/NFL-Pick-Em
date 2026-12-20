@@ -1730,8 +1730,8 @@
         "away": "Indianapolis Colts",
         "homeMoneyline": -116,
         "awayMoneyline": -102,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 14
       },
       "Game 6": {
         "home": "New York Giants",
@@ -1778,8 +1778,8 @@
         "away": "Jacksonville Jaguars",
         "homeMoneyline": 118,
         "awayMoneyline": -138,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 16
       },
       "Game 12": {
         "home": "Arizona Cardinals",
@@ -2235,7 +2235,7 @@
       "ties": 0
     },
     "Atlanta Falcons": {
-      "wins": 3,
+      "wins": 4,
       "losses": 10,
       "ties": 0
     },
@@ -2246,12 +2246,12 @@
     },
     "Cleveland Browns": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "Cincinnati Bengals": {
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "Indianapolis Colts": {
@@ -2296,11 +2296,11 @@
     },
     "Washington Commanders": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 1
     },
     "New York Giants": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 1
     },
@@ -2310,7 +2310,7 @@
       "ties": 0
     },
     "Carolina Panthers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
