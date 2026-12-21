@@ -1802,8 +1802,8 @@
         "away": "Dallas Cowboys",
         "homeMoneyline": -215,
         "awayMoneyline": 180,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 30,
+        "awayScore": 23
       },
       "Game 15": {
         "home": "Minnesota Vikings",
@@ -2281,11 +2281,11 @@
     },
     "Arizona Cardinals": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "New York Jets": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0
     },

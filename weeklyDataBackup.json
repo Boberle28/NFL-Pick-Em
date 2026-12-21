@@ -1786,8 +1786,8 @@
         "away": "New York Jets",
         "homeMoneyline": 150,
         "awayMoneyline": -178,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 14,
+        "awayScore": 35
       },
       "Game 13": {
         "home": "Las Vegas Raiders",
