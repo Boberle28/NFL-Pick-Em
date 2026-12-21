@@ -1794,8 +1794,8 @@
         "away": "Denver Broncos",
         "homeMoneyline": 235,
         "awayMoneyline": -290,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 30,
+        "awayScore": 31
       },
       "Game 14": {
         "home": "Los Angeles Rams",
@@ -2271,7 +2271,7 @@
     },
     "Las Vegas Raiders": {
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "New Orleans Saints": {
@@ -2315,7 +2315,7 @@
       "ties": 0
     },
     "Denver Broncos": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0
     },
