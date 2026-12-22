@@ -1818,8 +1818,8 @@
         "away": "New England Patriots",
         "homeMoneyline": -550,
         "awayMoneyline": 410,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 23
       }
     },
     "week16": {
@@ -2231,7 +2231,7 @@
     },
     "Kansas City Chiefs": {
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "Atlanta Falcons": {
@@ -2265,7 +2265,7 @@
       "ties": 0
     },
     "New England Patriots": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
