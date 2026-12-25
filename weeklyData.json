@@ -1828,8 +1828,8 @@
         "away": "Houston Texans",
         "homeMoneyline": 290,
         "awayMoneyline": -360,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 13,
+        "awayScore": 17
       },
       "Game 2": {
         "home": "Chicago Bears",
