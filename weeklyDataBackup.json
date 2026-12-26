@@ -1836,8 +1836,8 @@
         "away": "Green Bay Packers",
         "homeMoneyline": -200,
         "awayMoneyline": 168,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 21,
+        "awayScore": 19
       },
       "Game 3": {
         "home": "Denver Broncos",
@@ -2336,7 +2336,7 @@
     },
     "Green Bay Packers": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "Detroit Lions": {
@@ -2365,7 +2365,7 @@
       "ties": 1
     },
     "Chicago Bears": {
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0
     },
