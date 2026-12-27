@@ -1900,8 +1900,8 @@
         "away": "New England Patriots",
         "homeMoneyline": -176,
         "awayMoneyline": 148,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 34,
+        "awayScore": 0
       },
       "Game 11": {
         "home": "Pittsburgh Steelers",
@@ -2266,7 +2266,7 @@
     },
     "New England Patriots": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "Las Vegas Raiders": {
@@ -2285,7 +2285,7 @@
       "ties": 0
     },
     "New York Jets": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },

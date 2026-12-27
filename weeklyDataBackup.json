@@ -1868,8 +1868,8 @@
         "away": "Cincinnati Bengals",
         "homeMoneyline": 270,
         "awayMoneyline": -335,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 23,
+        "awayScore": 41
       },
       "Game 7": {
         "home": "Miami Dolphins",
@@ -1884,8 +1884,8 @@
         "away": "Washington Commanders",
         "homeMoneyline": -340,
         "awayMoneyline": 275,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 10,
+        "awayScore": 17
       },
       "Game 9": {
         "home": "New Orleans Saints",
@@ -2250,13 +2250,13 @@
       "ties": 0
     },
     "Cincinnati Bengals": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
     "Indianapolis Colts": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Miami Dolphins": {
@@ -2295,7 +2295,7 @@
       "ties": 1
     },
     "Washington Commanders": {
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 1
     },
@@ -2371,7 +2371,7 @@
     },
     "Minnesota Vikings": {
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     }
   }
