@@ -1868,8 +1868,8 @@
         "away": "Cincinnati Bengals",
         "homeMoneyline": 270,
         "awayMoneyline": -335,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 23,
+        "awayScore": 41
       },
       "Game 7": {
         "home": "Miami Dolphins",
@@ -2250,13 +2250,13 @@
       "ties": 0
     },
     "Cincinnati Bengals": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
     "Indianapolis Colts": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Miami Dolphins": {

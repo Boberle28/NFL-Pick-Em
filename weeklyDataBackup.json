@@ -1852,8 +1852,8 @@
         "away": "Los Angeles Rams",
         "homeMoneyline": -205,
         "awayMoneyline": 172,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 13
       },
       "Game 5": {
         "home": "Atlanta Falcons",
@@ -2316,7 +2316,7 @@
     },
     "Denver Broncos": {
       "wins": 11,
-      "losses": 4,
+      "losses": 3,
       "ties": 0
     },
     "Tennessee Titans": {
@@ -2325,7 +2325,7 @@
       "ties": 0
     },
     "Seattle Seahawks": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -2346,7 +2346,7 @@
     },
     "Los Angeles Rams": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "Houston Texans": {
@@ -2355,7 +2355,7 @@
       "ties": 0
     },
     "Buffalo Bills": {
-      "wins": 13,
+      "wins": 12,
       "losses": 2,
       "ties": 0
     },
