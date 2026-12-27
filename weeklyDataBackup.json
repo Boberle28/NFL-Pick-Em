@@ -1860,8 +1860,8 @@
         "away": "Tampa Bay Buccaneers",
         "homeMoneyline": 140,
         "awayMoneyline": -166,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 9,
+        "awayScore": 26
       },
       "Game 6": {
         "home": "Indianapolis Colts",
@@ -2236,11 +2236,11 @@
     },
     "Atlanta Falcons": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },

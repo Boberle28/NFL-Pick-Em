@@ -1876,8 +1876,8 @@
         "away": "Los Angeles Chargers",
         "homeMoneyline": 184,
         "awayMoneyline": -220,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 22
       },
       "Game 8": {
         "home": "Minnesota Vikings",
@@ -1892,8 +1892,8 @@
         "away": "Arizona Cardinals",
         "homeMoneyline": -270,
         "awayMoneyline": 220,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 41,
+        "awayScore": 16
       },
       "Game 10": {
         "home": "New York Jets",
@@ -2236,11 +2236,11 @@
     },
     "Atlanta Falcons": {
       "wins": 4,
-      "losses": 11,
+      "losses": 10,
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
-      "wins": 6,
+      "wins": 5,
       "losses": 9,
       "ties": 0
     },
