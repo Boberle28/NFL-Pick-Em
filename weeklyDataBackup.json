@@ -1908,8 +1908,8 @@
         "away": "Carolina Panthers",
         "homeMoneyline": 134,
         "awayMoneyline": -158,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 6,
+        "awayScore": 16
       },
       "Game 12": {
         "home": "Baltimore Ravens",
@@ -2225,7 +2225,7 @@
       "ties": 0
     },
     "Los Angeles Chargers": {
-      "wins": 2,
+      "wins": 3,
       "losses": 12,
       "ties": 0
     },
@@ -2236,11 +2236,11 @@
     },
     "Atlanta Falcons": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Tampa Bay Buccaneers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -2261,7 +2261,7 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 13,
+      "losses": 14,
       "ties": 0
     },
     "New England Patriots": {
@@ -2275,13 +2275,13 @@
       "ties": 0
     },
     "New Orleans Saints": {
-      "wins": 4,
+      "wins": 5,
       "losses": 10,
       "ties": 0
     },
     "Arizona Cardinals": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "New York Jets": {
