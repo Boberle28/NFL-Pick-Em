@@ -1956,48 +1956,48 @@
       "Game 1": {
         "home": "Cincinnati Bengals",
         "away": "Baltimore Ravens",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -375,
+        "awayMoneyline": 300,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 2": {
         "home": "Atlanta Falcons",
         "away": "New Orleans Saints",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 126,
+        "awayMoneyline": -148,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 3": {
         "home": "Cleveland Browns",
         "away": "Indianapolis Colts",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -295,
+        "awayMoneyline": 240,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 4": {
         "home": "Dallas Cowboys",
         "away": "New York Giants",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -126,
+        "awayMoneyline": 108,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 5": {
         "home": "Tennessee Titans",
         "away": "Pittsburgh Steelers",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 102,
+        "awayMoneyline": -120,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 6": {
         "home": "Miami Dolphins",
         "away": "Buffalo Bills",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 1100,
+        "awayMoneyline": -2000,
         "homeScore": -1,
         "awayScore": -1
       },
@@ -2012,40 +2012,40 @@
       "Game 8": {
         "home": "New York Jets",
         "away": "Minnesota Vikings",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 180,
+        "awayMoneyline": -215,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 9": {
         "home": "Los Angeles Chargers",
         "away": "Kansas City Chiefs",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 370,
+        "awayMoneyline": -480,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 10": {
         "home": "Tampa Bay Buccaneers",
         "away": "Los Angeles Rams",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 160,
+        "awayMoneyline": -190,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 11": {
         "home": "Carolina Panthers",
         "away": "Seattle Seahawks",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": 172,
+        "awayMoneyline": -205,
         "homeScore": -1,
         "awayScore": -1
       },
       "Game 12": {
         "home": "Jacksonville Jaguars",
         "away": "Washington Commanders",
-        "homeMoneyline": 1.0,
-        "awayMoneyline": 1.0,
+        "homeMoneyline": -405,
+        "awayMoneyline": 320,
         "homeScore": -1,
         "awayScore": -1
       },

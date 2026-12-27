@@ -1916,8 +1916,8 @@
         "away": "Cleveland Browns",
         "homeMoneyline": -144,
         "awayMoneyline": 122,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 23,
+        "awayScore": 20
       },
       "Game 13": {
         "home": "Las Vegas Raiders",
@@ -2246,7 +2246,7 @@
     },
     "Cleveland Browns": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "Cincinnati Bengals": {
@@ -2360,7 +2360,7 @@
       "ties": 0
     },
     "Baltimore Ravens": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 1
     },
