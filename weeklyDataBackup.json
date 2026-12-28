@@ -1932,16 +1932,16 @@
         "away": "San Francisco 49ers",
         "homeMoneyline": 126,
         "awayMoneyline": -148,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 20,
+        "awayScore": 9
       },
       "Game 15": {
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
         "homeMoneyline": 166,
         "awayMoneyline": -198,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 24,
+        "awayScore": 30
       },
       "Game 16": {
         "home": "Detroit Lions",
@@ -2230,7 +2230,7 @@
       "ties": 0
     },
     "Kansas City Chiefs": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -2331,7 +2331,7 @@
     },
     "San Francisco 49ers": {
       "wins": 13,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "Green Bay Packers": {
