@@ -1948,8 +1948,8 @@
         "away": "New York Giants",
         "homeMoneyline": -300,
         "awayMoneyline": 245,
-        "homeScore": -1,
-        "awayScore": -1
+        "homeScore": 17,
+        "awayScore": 10
       }
     },
     "week17": {
@@ -2301,7 +2301,7 @@
     },
     "New York Giants": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     "Jacksonville Jaguars": {
@@ -2340,7 +2340,7 @@
       "ties": 0
     },
     "Detroit Lions": {
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0
     },
