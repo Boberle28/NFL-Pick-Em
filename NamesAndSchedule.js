@@ -1417,7 +1417,7 @@ week16.AddGame(KC, SF);
 week16.AddGame(DAL, JAX);
 week16.AddGame(DET, NYG);
 
-let week17 = new Week(17, "2027-01-01T01:15:10Z", "2027-01-05T01:15:00Z");
+let week17 = new Week(17, "2027-01-01T01:21:00Z", "2027-01-05T01:15:00Z");
 week17.AddGame(CIN, BAL);
 week17.AddGame(ATL, NO);
 week17.AddGame(CLE, IND);
